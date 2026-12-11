@@ -78,16 +78,16 @@ Everything profiled for Suki AI is published on APIs.io rather than in this repo
 - [Suki AI Ambient Content API](https://apis.io/apis/suki-ai/suki-ai-ambient-content-api/) — The Ambient Content API from Suki AI — 6 operation(s) for ambient content.
 - [Suki AI Ambient Sessions API](https://apis.io/apis/suki-ai/suki-ai-ambient-sessions-api/) — The Ambient Sessions API from Suki AI — 4 operation(s) for ambient sessions.
 - [Suki AI Authentication API](https://apis.io/apis/suki-ai/suki-ai-authentication-api/) — The Authentication API from Suki AI — 3 operation(s) for authentication.
-- [Suki AI Feedback API](https://apis.io/apis/suki-ai/suki-ai-feedback-api/) — The Feedback API from Suki AI — 1 operation(s) for feedback.
 - [Suki AI Form Filling Content API](https://apis.io/apis/suki-ai/suki-ai-form-filling-content-api/) — The Form Filling Content API from Suki AI — 1 operation(s) for form filling content.
 - [Suki AI Form Filling Sessions API](https://apis.io/apis/suki-ai/suki-ai-form-filling-sessions-api/) — The Form Filling Sessions API from Suki AI — 4 operation(s) for form filling sessions.
 - [Suki AI Info API](https://apis.io/apis/suki-ai/suki-ai-info-api/) — The Info API from Suki AI — 5 operation(s) for info.
 - [Suki AI Notifications API](https://apis.io/apis/suki-ai/suki-ai-notifications-api/) — The Notifications API from Suki AI — 1 operation(s) for notifications.
 - [Suki AI User Preferences API](https://apis.io/apis/suki-ai/suki-ai-user-preferences-api/) — The User Preferences API from Suki AI — 1 operation(s) for user preferences.
-- [Suki AI Content API](https://apis.io/apis/suki-ai/suki-ai-content-api/) — Generated Note And Transcript Retrieval
 - [Suki AI Preferences API](https://apis.io/apis/suki-ai/suki-ai-preferences-api/) — Provider Personalization
-- [Suki AI Sessions API](https://apis.io/apis/suki-ai/suki-ai-sessions-api/) — Ambient Session Lifecycle
 - [Suki AI Templates API](https://apis.io/apis/suki-ai/suki-ai-templates-api/) — Suki Hosted Form Templates
+- [Suki AI Content API](https://apis.io/apis/suki-ai/suki-ai-content-api/) — Generated Note And Transcript Retrieval
+- [Suki AI Feedback API](https://apis.io/apis/suki-ai/suki-ai-feedback-api/) — Note And Section Feedback
+- [Suki AI Sessions API](https://apis.io/apis/suki-ai/suki-ai-sessions-api/) — Ambient Session Lifecycle
 
 ### Published properties
 
@@ -117,15 +117,27 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Suki Ai Agentic Access](https://apis.io/agentic-access/suki-ai/suki-ai-agentic-access/)
+- [Suki AI Agentic Access](https://apis.io/agentic-access/suki-ai/suki-ai-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
+- [AmbientFeedback](https://apis.io/schemas/suki-ai/suki-ai-ambient-feedback/)
 - [Suki Ambient Session](https://apis.io/schemas/suki-ai/suki-ai-ambient-session/)
+- [AmbientSessionCreate](https://apis.io/schemas/suki-ai/suki-ai-ambient-session-create/)
 - [Suki Clinical Note](https://apis.io/schemas/suki-ai/suki-ai-clinical-note/)
+- [FormFillingContext](https://apis.io/schemas/suki-ai/suki-ai-form-filling-context/)
+- [FormFillingFeedback](https://apis.io/schemas/suki-ai/suki-ai-form-filling-feedback/)
+- [FormFillingSession](https://apis.io/schemas/suki-ai/suki-ai-form-filling-session/)
+- [FormStructuredData](https://apis.io/schemas/suki-ai/suki-ai-form-structured-data/)
 - [Suki Form Template](https://apis.io/schemas/suki-ai/suki-ai-form-template/)
+- [RecordingUrl](https://apis.io/schemas/suki-ai/suki-ai-recording-url/)
+- [SessionContext](https://apis.io/schemas/suki-ai/suki-ai-session-context/)
+- [SessionStatus](https://apis.io/schemas/suki-ai/suki-ai-session-status/)
+- [StructuredClinicalData](https://apis.io/schemas/suki-ai/suki-ai-structured-clinical-data/)
+- [Transcript](https://apis.io/schemas/suki-ai/suki-ai-transcript/)
+- [UserPreferences](https://apis.io/schemas/suki-ai/suki-ai-user-preferences/)
 
 #### JSON-LD (1)
 
@@ -143,7 +155,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Suki Ai Ambient Create Session Example](https://apis.io/examples/suki-ai/suki-ai-ambient-create-session-example/)
+- [Suki AI Ambient Create Session Example](https://apis.io/examples/suki-ai/suki-ai-ambient-create-session-example/)
 
 #### Collections (19)
 
@@ -169,37 +181,38 @@ Postman and Open Collection request collections.
 - [Suki Ambient Auth Templates API](https://apis.io/collections/suki-ai/open-suki-ai-templates-api/)
 - [Suki Platform Ambient Content User Preferences API](https://apis.io/collections/suki-ai/open-suki-ai-user-preferences-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Suki AI — asyncapi rules](https://apis.io/rules/suki-ai/suki-ai-asyncapi-spectral-rules/)
 - [Suki AI — jsonschema rules](https://apis.io/rules/suki-ai/suki-ai-jsonschema-spectral-rules/)
+- [Suki AI API Rules](https://apis.io/rules/suki-ai/suki-ai-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Suki Ai Authentication](https://apis.io/security/suki-ai/suki-ai-authentication/)
-- [Suki Ai Domain Security](https://apis.io/security/suki-ai/suki-ai-domain-security/)
+- [Suki AI Authentication](https://apis.io/security/suki-ai/suki-ai-authentication/)
+- [Suki AI Domain Security](https://apis.io/security/suki-ai/suki-ai-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Suki Ai Plans Pricing](https://apis.io/plans/suki-ai/suki-ai-plans-pricing/)
+- [Suki AI Plans Pricing](https://apis.io/plans/suki-ai/suki-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Suki Ai Rate Limits](https://apis.io/rate-limits/suki-ai/suki-ai-rate-limits/)
+- [Suki AI Rate Limits](https://apis.io/rate-limits/suki-ai/suki-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Suki Ai Finops](https://apis.io/finops/suki-ai/suki-ai-finops/)
+- [Suki AI Finops](https://apis.io/finops/suki-ai/suki-ai-finops/)
 
 ## Where to find this API
 
@@ -209,23 +222,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developer.suki.ai/documentation/overview)
 - [API reference](https://developer.suki.ai/api-reference/overview)
 - [Blog](https://www.suki.ai/blog/)
+- [Trust centre](https://trust.suki.ai/)
 - [Terms of service](https://www.suki.ai/terms-of-service/)
 - [Privacy policy](https://www.suki.ai/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 48.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 80.8 |
-| Contract quality | 60.0 |
+| Discoverability | 81.7 |
+| Contract quality | 60.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 34.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 22.0** — agent-aware
+**Agent readiness 24.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -236,9 +250,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -250,8 +264,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 23.4** — Health
+**Regulatory alignment 18.8** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/suki-ai/](https://apis.io/providers/suki-ai/).
 
